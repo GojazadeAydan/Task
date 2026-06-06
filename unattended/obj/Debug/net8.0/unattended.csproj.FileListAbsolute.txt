@@ -1,0 +1,14 @@
+C:\Users\USER\Desktop\unattended\unattended\bin\Debug\net8.0\unattended.exe
+C:\Users\USER\Desktop\unattended\unattended\bin\Debug\net8.0\unattended.deps.json
+C:\Users\USER\Desktop\unattended\unattended\bin\Debug\net8.0\unattended.runtimeconfig.json
+C:\Users\USER\Desktop\unattended\unattended\bin\Debug\net8.0\unattended.dll
+C:\Users\USER\Desktop\unattended\unattended\bin\Debug\net8.0\unattended.pdb
+C:\Users\USER\Desktop\unattended\unattended\obj\Debug\net8.0\unattended.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\unattended\unattended\obj\Debug\net8.0\unattended.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\unattended\unattended\obj\Debug\net8.0\unattended.AssemblyInfo.cs
+C:\Users\USER\Desktop\unattended\unattended\obj\Debug\net8.0\unattended.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\unattended\unattended\obj\Debug\net8.0\unattended.dll
+C:\Users\USER\Desktop\unattended\unattended\obj\Debug\net8.0\refint\unattended.dll
+C:\Users\USER\Desktop\unattended\unattended\obj\Debug\net8.0\unattended.pdb
+C:\Users\USER\Desktop\unattended\unattended\obj\Debug\net8.0\unattended.genruntimeconfig.cache
+C:\Users\USER\Desktop\unattended\unattended\obj\Debug\net8.0\ref\unattended.dll
